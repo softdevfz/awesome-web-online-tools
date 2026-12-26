@@ -1,0 +1,9 @@
+name: "Remove Photo Location"
+url: https://skin.brainy.ae/remove-photo-location
+category: image-optimizer
+description: "Remove GPS coordinates, the date and camera data from a copy of a JPEG, PNG or WebP photo in your browser, with no upload or sign-up."
+pricing: free        # free | freemium
+client_side: true
+status: active      # active | archived
+added_at: '2026-12-26'
+submitted_by: softdevfz
